@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Đăng kí sinh viên mới</h1>
+    <form>
+        <label for="name">Họ và tên</label>
+        <input type="text" id="name" name="name" value="Nguyễn Văn An" />
+        <br />
+        <label for="dob">Ngày sinh</label>
+        <input type="date" id="dob" name="dob" value="2005-03-15" />
+        <br />
+        <label for="admission">Tháng và năm nhập học</label>
+        <input type="month" id="admission" name="admission" value="2023-09" />
+        <br />
+        <label for="time">Thời gian học</label>
+        <input type="time" id="time" name="time" value="08:00" />
+        <br />
+        <label for="time">Thời gian học</label>
+        <input type="time" id="time" name="time" value="08:00" />
+        <br />
+        <label for="gender">Giới tính</label>
+        <input type="radio" id="male" name="gender" value="male" />
+        <label for="male">Nam</label>
+        <input type="radio" id="female" name="gender" value="female" />
+        <label for="female">Nữ</label>
+        <br />
+        <label for="email">Email sinh viên</label>
+        <input type="email" id="email" name="email" value="sinhvien@university.edu.vn"/>
+        <br />
+        <label for="password">Mật khẩu</label>
+        <input type="password" name="password" id="password" value="11111111111">
+        <br />
+        <label for="aim">Mục tiêu học tập</label>
+        <textarea name="aim" id="aim">Muốn trở thành lập trình viên giỏi và đóng góp cho xã hội</textarea>
+        <br />
+        <label for="base">Cơ sở</label>
+        <select name="base">
+            <option value="hn">Hà Nội</option>
+        </select>
+        <br />
+        <label for="photo">Ảnh thẻ sinh viên</label>
+        <input type="file" name="photo" id="photo" accept="image/*" />
+        <br />
+        <label for="level">Tiến độ học tập</label>
+        <input type="range" name="level" id="level" min="0" max="10" value="6" />
+        <br />
+        <label for="year">Năm học thứ</label>
+        <input type="number" name="year" id="year" min="1" max="5" value="2" />
+        <br />
+        <label for="search">Tìm kiếm khóa học</label>
+        <input type="search" name="search" id="search" value="Khoa học máy tính" />
+        <br />
+        <label for="color">Màu sắc yêu thích</label>
+        <input type="color" name="color" id="color" />
+        <br />
+        <button>Hủy</button>
+        <input type="reset" value="Làm mới" />
+        <input type="submit" value="Gửi" />
+    </form>
+</body>
+</html>
